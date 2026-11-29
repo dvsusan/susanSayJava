@@ -8,6 +8,7 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 
 - 📖 完整网站（题库 + 场景设计 + 项目源码）：https://www.susan.net.cn
 - 🚀 项目实战（14 个可写进简历的企业级Java+AI项目）：https://www.susan.net.cn/project/
+- 🔥 企业智能知识库项目开源地址：https://github.com/dv-susan/knowledge-base-backend
 
 这里有面试八股文，面试真题，工作经验分享，踩坑日记，学习路线，还有个人成长经历等。
 
