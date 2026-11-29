@@ -7,7 +7,7 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 > ⭐ 点右上角给一个 Star，鼓励技术人输出更多干货，爱了 ！
 
 - 📖 完整网站（题库 + 场景设计 + 项目源码）：https://www.susan.net.cn
-- 🚀 项目实战（13 个可写进简历的企业级项目）：https://www.susan.net.cn/project/
+- 🚀 项目实战（14 个可写进简历的企业级Java+AI项目）：https://www.susan.net.cn/project/
 
 这里有面试八股文，面试真题，工作经验分享，踩坑日记，学习路线，还有个人成长经历等。
 
@@ -36,6 +36,7 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 ![](https://pic.imgdb.cn/item/62c82558f54cd3f93756e811.png)
 
 ## AI相关
+- [为什么越来越多人用Apache Tika？](https://mp.weixin.qq.com/s/fD4qlBFzOK6YJj1ONIPn6w)
 - [Claude Code 配上 DeepSeek V4，性价比炸了（附保姆级教程）](https://mp.weixin.qq.com/s/8BP540tiw42aEC6HBi1FsA)
 - [Claude Code 35个实用技巧，yyds](https://mp.weixin.qq.com/s/kdzzTL3yillDWHL3XlJP1w)
 - [为什么越来越多人用 Docling ？](https://mp.weixin.qq.com/s/a6zmjSBsDoV3MhCIm8dqqw)
@@ -291,7 +292,9 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 ## JVM系列
 - [聊聊JVM](https://mp.weixin.qq.com/s/wApsmB1B9hJR-zmZr4ogdg)   
 - [聊聊JVM内存布局](https://mp.weixin.qq.com/s/y9eLMW1NsRDbdA2j1USAFw)   
-
+- [JVM如何调优？](https://mp.weixin.qq.com/s/mf_5KgSwyh7ylgu6x0slpg)
+- [一次诡异的JVM OOM事故](https://mp.weixin.qq.com/s/v8Pr5Zp6A1qvp_FWY8Gmxg)
+- [JVM如何性能调优？](https://mp.weixin.qq.com/s/dhKny-j_f0pA27WvMk5rLQ)
 
 ## netty系列
 - [聊聊Netty那些事儿](https://mp.weixin.qq.com/s/-sPwfOVjW-JPGcTNyJoCkw)   
