@@ -155,7 +155,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [面试前看了这篇spring事务的文章，让我多要了2k的工资](https://mp.weixin.qq.com/s/lVwKyZ7yqdALCAIWst6MTQ)   
 - [聊聊Spring事务](https://mp.weixin.qq.com/s/B382Nyp4LdWi-3WXd8YPLQ)   
 - [聊聊Bean的生命周期](https://mp.weixin.qq.com/s/O2UwCwlrzPrhnHTZPhxZfg)   
-- [聊聊Spring中最常用的11个扩展点](https://mp.weixin.qq.com/s/yUMIqZINL2YKBGLQ0Zys9w)   
+- [聊聊Spring中最常用的11个扩展点](https://mp.weixin.qq.com/s/yUMIqZINL2YKBGLQ0Zys9w)
+- [聊聊Spring中最常用的10种设计模式](https://mp.weixin.qq.com/s/qCZdoUR9oxScggc0MYsz7Q)
 
 ## SpringBoot系列
 - [Fastjson 2 也炸了，影响数百万Spring Boot项目！](https://mp.weixin.qq.com/s/YAGAE6LsGlkn7vbywVBqbw) 
@@ -268,7 +269,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [复盘一次线上Redis缓存雪崩事故...](https://mp.weixin.qq.com/s/_fskgohUxzW9DAJxyxZ4LQ)   
 - [一次线上事故，我顿悟了异步](https://mp.weixin.qq.com/s/Z1g6pr66v98mkxbCRAnqeg)   
 - [记一次dubbo内存泄露排查经历](https://mp.weixin.qq.com/s/M4SwnYG6af5vAlAg04RgUg)   
-- [糟了，线上服务出现OOM了](https://mp.weixin.qq.com/s/dEfYbCz_eUkLElRN3QJojg)   
+- [糟了，线上服务出现OOM了](https://mp.weixin.qq.com/s/dEfYbCz_eUkLElRN3QJojg)
+- [接口被刷百万QPS，怎么防？](https://mp.weixin.qq.com/s/Ev5SpphhB6NRAwSJwdcD1g)
 
 
 ## 多线程
@@ -320,7 +322,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [权限系统就该这么设计，yyds](https://mp.weixin.qq.com/s/qbRJtUfZwrpF4_izoOSWDQ)   
 - [开发一个不崩溃的核酸系统难吗？](https://mp.weixin.qq.com/s/1LqffaIwK_CcpIZtt3jMjw)   
 - [B站从0到1000万](https://mp.weixin.qq.com/s/7TfGj87K1MlISh9VSK1LQw)   
-
+- [给你1亿的Redis key，如何高效统计？](https://mp.weixin.qq.com/s/Q-13rR1QkFWVqOMGUSrbng)
+- [100万QPS短链系统如何设计？](https://mp.weixin.qq.com/s/cMes2oMeEjjHcYBUVBaMVQ)
 
 ## 设计模式
 - [单例模式，真不简单](./docs/基础/单例模式，真不简单.md)   
