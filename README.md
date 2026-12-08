@@ -127,7 +127,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [实现web实时消息推送的7种方案](https://mp.weixin.qq.com/s/WaUreDLtRP1M5jlpFOtemg)   
 - [聊聊分布式ID](https://mp.weixin.qq.com/s/RAwEUeTA3xorYLt7EpjGhg)   
 - [学会这10种定时任务，我有点飘了](https://mp.weixin.qq.com/s/D98xFBCS5CSwSXQ22itQqA) 
-- [分库分表后，如何保证数据一致性？](https://mp.weixin.qq.com/s/7RdOJjRkOLK5VXkEsZJqQQ) 
+- [分库分表后，如何保证数据一致性？](https://mp.weixin.qq.com/s/7RdOJjRkOLK5VXkEsZJqQQ)
+- [微服务Token鉴权的7种方案](https://mp.weixin.qq.com/s/oPkgnz4xpinytPQyU6WCnw)
 
 ## 高可用系列
 - [搞懂异地多活，看这篇就够了](https://mp.weixin.qq.com/s/nAK1iv6w4gZaYaQlvL2kKw)
