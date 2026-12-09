@@ -110,6 +110,7 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [excel百万数据如何导入导出？](https://mp.weixin.qq.com/s/Jt7s-A0TGTtsYC9LvXR4cg)
 - [微信为什么使用SQLite保存聊天记录？](https://mp.weixin.qq.com/s/F1escFQHY6h2_3Z_6iwx7Q)
 - [为什么越来越多人用JD-hotkey？](https://mp.weixin.qq.com/s/Fez_OBpTqJYNnuu6EwQXiw)
+- [为什么越来越多人用Kong？](https://mp.weixin.qq.com/s/ObcXNEN-iNNIWN-r3FzlqQ)
 
 ## 分布式系列
 - [聊聊分布式锁](https://mp.weixin.qq.com/s/IDO6RPiOEXQBVIodZG_x3A)
@@ -334,7 +335,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [java中那些让你傻傻分不清楚的小细节](./docs/基础/java中那些让你傻傻分不清楚的小细节.md)   
 - [迷茫了，我们到底该不该用lombok？](./docs/基础/迷茫了，我们到底该不该用lombok？.md)   
 - [为什么网络 I/O 会被阻塞？](https://mp.weixin.qq.com/s/nUR6Xsg1SDRT2l1Iy4Mk-w)   
-- [聊聊Java中代码优化的30个小技巧](https://mp.weixin.qq.com/s/ZKY_9MZTs5Gav0vHphRZdg)   
+- [聊聊Java中代码优化的30个小技巧](https://mp.weixin.qq.com/s/ZKY_9MZTs5Gav0vHphRZdg)
+- [JDK8、JDK11、JDK17、JDK21、JDK25，到底该选哪个？](https://mp.weixin.qq.com/s/DzlK3RtoIFLWbXypBrldLQ)
 
 ## 网络
 - [断网了，还能ping通 127.0.0.1 吗？](https://mp.weixin.qq.com/s/xkJYc9rHRD5B7a5Js_0_xg)   
