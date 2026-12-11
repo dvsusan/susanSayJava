@@ -1,4 +1,4 @@
-<img width="722" height="886" alt="image" src="https://github.com/user-attachments/assets/84a29d55-6be6-472e-8272-43f46baa5604" /># Java面试八股文与企业级项目实战（持续更新）
+# Java面试八股文与企业级项目实战（持续更新）
 
 Java 后端面试题与项目实战合集：覆盖 Java 基础、JVM、并发编程、Spring、
 Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高并发、
@@ -8,6 +8,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 
 - 📖 完整网站（题库 + 场景设计 + 项目源码）：https://www.susan.net.cn
 - 🚀 项目实战（14 个可写进简历的企业级Java+AI项目）：https://www.susan.net.cn/project/
+<img width="1258" height="895" alt="截屏2026-12-11 10 33 27" src="https://github.com/user-attachments/assets/5b313de0-e225-42f4-b0e6-68dc597d171e" />
+  
 - 🔥 企业智能知识库项目开源地址：https://github.com/dv-susan/knowledge-base-backend
 
 这里有面试八股文，面试真题，工作经验分享，踩坑日记，学习路线，还有个人成长经历等。
