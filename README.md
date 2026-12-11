@@ -1,4 +1,4 @@
-# Java面试八股文与企业级项目实战（持续更新）
+<img width="722" height="886" alt="image" src="https://github.com/user-attachments/assets/84a29d55-6be6-472e-8272-43f46baa5604" /># Java面试八股文与企业级项目实战（持续更新）
 
 Java 后端面试题与项目实战合集：覆盖 Java 基础、JVM、并发编程、Spring、
 Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高并发、
@@ -37,6 +37,9 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 ![](https://pic.imgdb.cn/item/62c82558f54cd3f93756e811.png)
 
 ## AI相关
+
+- [RAG准确率的常见优化方案有哪些?](https://mp.weixin.qq.com/s/OSYX7Ncug2aPFERLo3zCzw)
+- [RAG的10道高频面试题](https://mp.weixin.qq.com/s/dGU9ZTaynbdb4LzJYZlJTw)
 - [为什么越来越多人用Apache Tika？](https://mp.weixin.qq.com/s/fD4qlBFzOK6YJj1ONIPn6w)
 - [Claude Code 配上 DeepSeek V4，性价比炸了（附保姆级教程）](https://mp.weixin.qq.com/s/8BP540tiw42aEC6HBi1FsA)
 - [Claude Code 35个实用技巧，yyds](https://mp.weixin.qq.com/s/kdzzTL3yillDWHL3XlJP1w)
