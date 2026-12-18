@@ -39,7 +39,7 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 ![](https://pic.imgdb.cn/item/62c82558f54cd3f93756e811.png)
 
 ## AI相关
-
+- [为什么越来越多人用Orca？](https://mp.weixin.qq.com/s/zGpEqFR1DzDzEIrEbQC5xg)
 - [RAG准确率的常见优化方案有哪些?](https://mp.weixin.qq.com/s/OSYX7Ncug2aPFERLo3zCzw)
 - [RAG的10道高频面试题](https://mp.weixin.qq.com/s/dGU9ZTaynbdb4LzJYZlJTw)
 - [为什么越来越多人用Apache Tika？](https://mp.weixin.qq.com/s/fD4qlBFzOK6YJj1ONIPn6w)
