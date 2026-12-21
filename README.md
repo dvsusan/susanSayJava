@@ -348,7 +348,8 @@ Spring Boot、Spring Cloud、MySQL、Redis、消息队列、分库分表、高�
 - [HTTP/3发布了](https://mp.weixin.qq.com/s/IQC-WQaD-Zx1jSD6M8cKUA)   
 - [输入 xxxhub 的背后到底发生了什么?](https://mp.weixin.qq.com/s/A1ttux9rDgYIxMSRA6weAQ)   
 - [既然有HTTP协议，为什么还要有RPC](https://mp.weixin.qq.com/s/GI9KWl_S7LsU5W3sP0T2GQ)   
-- [有HTTP协议，为什么还要websocket协议？](https://mp.weixin.qq.com/s/w_kBMno9IJQDixUPOsIVeA)   
+- [有HTTP协议，为什么还要websocket协议？](https://mp.weixin.qq.com/s/w_kBMno9IJQDixUPOsIVeA)
+- [推送实时消息的8种常用方案](https://mp.weixin.qq.com/s/P4lpFGi3i5wgX-__4sNh2g)
 
 
 ## 踩坑日记
